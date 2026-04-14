@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iris - Dashboard de PQRS</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .dashboard { max-width: 1000px; margin: auto; background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); padding: 30px; }
+        header { border-bottom: 2px solid #0056b3; padding-bottom: 10px; margin-bottom: 20px; display: flex; justify-content: space-between; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; background: #fafafa; }
+        .btn { background: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; width: 100%; font-weight: bold; }
+        .status { color: #d9534f; font-weight: bold; font-size: 1.2em; text-align: center; }
+        h2 { color: #333; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>IRIS - Sistema Inteligente de PQRS</h1>
+            <p>UNIMINUTO - NRC 87926</p>
+        </header>
+        
+        <div class="grid">
+            <div class="card">
+                <h2>1. Captura de Datos (Módulo OCR)</h2>
+                <div style="border: 2px dashed #0056b3; padding: 40px; text-align: center; margin-bottom: 10px;">
+                    📷 Subir foto de factura de energía
+                </div>
+                <button class="btn">Procesar con IA</button>
+            </div>
+
+            <div class="card">
+                <h2>2. Clasificación Automática</h2>
+                <p><strong>Motivo detectado:</strong> Consumo excesivo (Lectura errónea)</p>
+                <p><strong>Sustentación:</strong> Aplicando Ley 142 de 1994</p>
+                <div class="status">Plazo legal: 15 días hábiles</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 20px;">
+            <h2>3. Generación de Documento Legal</h2>
+            <p>Usuario: Juan David Aponte - ID: 1052286</p>
+            <button class="btn" style="background: #28a745;">Descargar PQRS Generada (PDF)</button>
+        </div>
+    </div>
+</body>
+</html>
